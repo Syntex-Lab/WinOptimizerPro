@@ -4,10 +4,10 @@
 **Профессиональная система оптимизации Windows и снижения задержек от Syntex Lab**
 
 [![Studio](https://shields.io)](https://github.com)
-[![Platform](https://shields.io)](https://github.com/WinOptimizerPro/releases/latest)
-[![Version](https://shields.io)](https://github.com/WinOptimizerPro/releases/latest)
+[![Platform](https://shields.io)](https://github.com/WinOptimizerPro/releases)
+[![Version](https://shields.io)](https://github.com/WinOptimizerPro/releases)
 
-[⬇️ **СКАЧАТЬ ПОСЛЕДНЮЮ ВЕРСИЮ (.EXE)**](https://github.com/WinOptimizerPro/releases/latest)
+### [⬇️ СКАЧАТЬ ПОСЛЕДНЮЮ ВЕРСИЮ (.EXE)](https://github.com/WinOptimizerPro/releases)
 
 </div>
 
@@ -28,13 +28,13 @@
 
 | Активация лицензии | Настройка модулей оптимизации |
 | :---: | :---: |
-| ![Активация](https://github.com/user-attachments/assets/b6ba801f-41c4-446e-8dfe-e350b712d3fe) | ![Настройка модулей](https://github.com/user-attachments/assets/5c465fb7-db28-4348-b32c-d9af9fd961c5) |
+| ![Активация](https://github.com) | ![Настройка модулей](https://github.com) |
 
 ---
 
 ## 📋 Инструкция по запуску (занимает 1 минуту)
 
-1. **Скачайте клиент:** перейдите в раздел [**Releases (Скачать)**](https://github.com/WinOptimizerPro/releases/latest) и загрузите файл `WinOptimizerPro.exe`.
+1. **Скачайте клиент:** перейдите в раздел [**Releases (Скачать)**](https://github.com/WinOptimizerPro/releases) и загрузите файл `WinOptimizerPro.exe` из блока **Assets**.
 2. **Запустите от имени Администратора:** кликните правой кнопкой мыши по файлу → **«Запуск от имени администратора»**.
    > 💡 *Если Windows SmartScreen покажет синее окно «Система Windows защитила ваш компьютер» — нажмите **«Подробнее»** → **«Выполнить в любом случае»** (это стандартное уведомление для новых программ без платной цифровой подписи).*
 3. **Активируйте лицензию:** вставьте ключ формата `WINPRO-XXXX-XXXX-XXXX-XXXX`, полученный после покупки, и нажмите **«Активировать»**.
