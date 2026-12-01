@@ -7,9 +7,10 @@
 [![Platform](https://shields.io)](https://github.com/WinOptimizerPro/releases)
 [![Version](https://shields.io)](https://github.com/WinOptimizerPro/releases)
 
-### [⬇️ СКАЧАТЬ ПОСЛЕДНЮЮ ВЕРСИЮ (.EXE)](https://github.com/WinOptimizerPro/releases)
+### [⬇️ СКАЧАТЬ WINOPTIMIZER PRO v1.1.0 (.EXE)](https://github.com/WinOptimizerPro/releases/download/v1.1.0/WinOptimizerPro.exe)
 
 </div>
+
 
 ---
 
