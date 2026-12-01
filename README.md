@@ -9,7 +9,7 @@
 ![Язык](https://img.shields.io/badge/язык-русский-blue?style=flat-square)
 ![Разработчик](https://img.shields.io/badge/Syntex%20Lab-8A2BE2?style=flat-square)
 
-### [⬇️ Скачать последнюю версию](https://github.com/Syntex-Lab/WinOptimizerPro/releases/latest)
+### [⬇️ Скачать программу](https://github.com/Syntex-Lab/WinOptimizerPro/releases/latest) · [🛒 Купить лицензионный ключ](https://ggsel.net/catalog/product/optimizaciia-pk-dlia-cs2-fps-stabilnyi-ms-i-minimalnyi-input-lag-105017998)
 
 Установка не требуется · .NET не нужен · один файл
 
@@ -60,6 +60,9 @@
 ---
 
 ## ❓ Частые вопросы
+
+**Где купить ключ?**
+На GGSEL: [Оптимизация ПК для CS2 — стабильный FPS и минимальный input lag](https://ggsel.net/catalog/product/optimizaciia-pk-dlia-cs2-fps-stabilnyi-ms-i-minimalnyi-input-lag-105017998). Ключ приходит сразу после оплаты, формат `WINPRO-XXXX-XXXX-XXXX-XXXX`.
 
 **Нужен ли интернет?**
 Да, для активации ключа и отправки отчёта. Для самой оптимизации — нет.
