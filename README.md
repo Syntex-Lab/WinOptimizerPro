@@ -25,8 +25,8 @@
     <td align="center"><b>Настройка модулей оптимизации</b></td>
   </tr>
   <tr>
-    <td><img src="https://github.com" width="330"></td>
-    <td><img src="https://github.com" width="330"></td>
+    <td><img src="[https://github.com](https://github.com/Syntex-Lab/WinOptimizerPro/blob/main/WinOptimizerPro.jpg)" width="330"></td>
+    <td><img src="[https://github.com](https://github.com/Syntex-Lab/WinOptimizerPro/blob/main/WinOptimizerPro2.jpg)" width="330"></td>
   </tr>
 </table>
 
