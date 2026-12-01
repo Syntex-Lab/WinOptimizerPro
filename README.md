@@ -2,7 +2,7 @@
   <h1>⚡ WINOPTIMIZER PRO</h1>
   <p><b>Профессиональная система оптимизации Windows и снижения задержек от Syntex Lab</b></p>
   <p><code>Разработчик: Syntex Lab</code> • <code>Платформа: Windows 10 / 11 (x64)</code> • <code>Версия: v1.1.0</code></p>
-  <h3><a href="https://github.com">⬇️ СКАЧАТЬ WINOPTIMIZER PRO v1.1.0 (.EXE)</a></h3>
+  <h3><a href="[https://github.com](https://github.com/Syntex-Lab/WinOptimizerPro/releases/download/v1.1.0/WinOptimizerPro.exe)">⬇️ СКАЧАТЬ WINOPTIMIZER PRO v1.1.0 (.EXE)</a></h3>
 </div>
 
 <hr>
