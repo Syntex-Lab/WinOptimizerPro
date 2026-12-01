@@ -25,7 +25,7 @@
 
 | Активация лицензии | Настройка модулей оптимизации |
 | :---: | :---: |
-| ![Активация](https://github.com) | ![Настройка модулей](https://github.com) |
+| ![Активация](https://github.com](https://github.com/user-attachments/assets/b6ba801f-41c4-446e-8dfe-e350b712d3fe) | ![Настройка модулей]([https://github.com](https://github.com/user-attachments/assets/5c465fb7-db28-4348-b32c-d9af9fd961c5)) |
 
 ---
 
