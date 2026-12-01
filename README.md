@@ -34,7 +34,7 @@
 
 <h2>📋 Инструкция по запуску (занимает 1 минуту)</h2>
 <ol>
-  <li><b>Скачайте клиент:</b> нажмите на кнопку <a href="https://github.com">Скачать WinOptimizer Pro v1.1.0 (.exe)</a> выше или перейдите в раздел <a href="https://github.com">Releases</a>.</li>
+  <li><b>Скачайте клиент:</b> нажмите на кнопку <a href="https://github.com/Syntex-Lab/WinOptimizerPro/releases/download/v1.1.0/WinOptimizerPro.exe">Скачать WinOptimizer Pro v1.1.0 (.exe)</a> выше или перейдите в раздел <a href="https://github.com/Syntex-Lab/WinOptimizerPro/releases">Releases</a>.</li>
   <li><b>Запустите от имени Администратора:</b> кликните правой кнопкой мыши по файлу → <b>«Запуск от имени администратора»</b>.<br>
   <i>💡 Если Windows SmartScreen покажет синее окно «Система Windows защитила ваш компьютер» — нажмите <b>«Подробнее»</b> → <b>«Выполнить в любом случае»</b> (это стандартное уведомление для новых программ без платной цифровой подписи).</i></li>
   <li><b>Активируйте лицензию:</b> вставьте ключ формата <code>WINPRO-XXXX-XXXX-XXXX-XXXX</code>, полученный после покупки, и нажмите <b>«Активировать»</b>.</li>
