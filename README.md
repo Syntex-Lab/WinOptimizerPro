@@ -3,10 +3,6 @@
 # ⚡ WINOPTIMIZER PRO
 **Профессиональная система оптимизации Windows и снижения задержек от Syntex Lab**
 
-[![Studio](https://shields.io)](https://github.com)
-[![Platform](https://shields.io)](https://github.com/WinOptimizerPro/releases)
-[![Version](https://shields.io)](https://github.com/WinOptimizerPro/releases)
-
 ### [⬇️ СКАЧАТЬ WINOPTIMIZER PRO v1.1.0 (.EXE)](https://github.com/Syntex-Lab/WinOptimizerPro/releases/download/v1.1.0/WinOptimizerPro.exe)
 
 </div>
