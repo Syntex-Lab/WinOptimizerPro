@@ -5,7 +5,7 @@
 **Настройка Windows 10/11 под игры: меньше фризов, ровный FPS, минимальный input lag**
 
 ![Платформа](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-0078D6?style=flat-square)
-![Версия](https://img.shields.io/badge/version-1.2.2-2ea44f?style=flat-square)
+![Версия](https://img.shields.io/github/v/release/Syntex-Lab/WinOptimizerPro?style=flat-square&color=2ea44f)
 ![Язык](https://img.shields.io/badge/язык-русский-blue?style=flat-square)
 ![Разработчик](https://img.shields.io/badge/Syntex%20Lab-8A2BE2?style=flat-square)
 
@@ -30,6 +30,7 @@
 | 🧹 **Чистота системы** | Кэши, временные файлы, отчёты об ошибках, лишние встроенные приложения |
 | 🛡️ **Откат в один клик** | Кнопка «Вернуть как было» возвращает службы, реестр, план питания и исключения антивируса |
 | 📊 **Отчёт о работе** | Каждый шаг записывается с временем и результатом — видно, что именно сделано |
+| 🔄 **Самообновление** | Новая версия предлагается прямо в программе — скачивать заново не нужно |
 
 ---
 
